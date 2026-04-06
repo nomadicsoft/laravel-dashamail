@@ -1,0 +1,43 @@
+{
+    "name": "nomadicsoft/laravel-dashamail",
+    "description": "Laravel mail transport for DashaMail transactional API",
+    "keywords": ["laravel", "dashamail", "mail", "email", "transport", "russian"],
+    "homepage": "https://nomadicsoft.io",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Nomadicsoft",
+            "email": "hello@nomadicsoft.io",
+            "homepage": "https://nomadicsoft.io"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "symfony/mailer": "^6.0|^7.0",
+        "illuminate/http": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "NomadicSoft\\LaravelDashaMail\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NomadicSoft\\LaravelDashaMail\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "NomadicSoft\\LaravelDashaMail\\DashaMailServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
