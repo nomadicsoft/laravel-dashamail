@@ -49,7 +49,7 @@ class DashaMailTransport extends AbstractTransport
 
         $replyTo = $email->getReplyTo();
         if (!empty($replyTo)) {
-            $payload['reply_to'] = $replyTo[0]->getAddress();
+            $payload['headers'] = json_encode(['Reply-To' => $replyTo[0]->getAddress()], JSON_THROW_ON_ERROR);
         }
 
         $cc = $email->getCc();
